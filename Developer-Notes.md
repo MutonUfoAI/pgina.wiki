@@ -1,13 +1,12 @@
-
 # Developer Notes
 
 ## Rolling a release
 
 1. Update version information in:
-    * pGina/src/Core/Properties/SharedAssemblyInfo.cs
-    * pGina/src/CredentialProvider/CredentialProvider.rc
-    * pGina/src/Gina/Gina/Gina.rc
-    * pGina/Installer/installer.iss
+    * `pGina/src/Core/Properties/SharedAssemblyInfo.cs`
+    * `pGina/src/CredentialProvider/CredentialProvider.rc`
+    * `pGina/src/Gina/Gina/Gina.rc`
+    * `pGina/Installer/installer.iss`
 2.  Run msbuild:
     * `msbuild /t:Clean pGinaBuild.msbuild.xml`
     * `msbuild pGinaBuild.msbuild.xml`
