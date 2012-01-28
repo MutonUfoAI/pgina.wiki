@@ -7,11 +7,12 @@
     * `pGina/src/CredentialProvider/CredentialProvider.rc`
     * `pGina/src/Gina/Gina/Gina.rc`
     * `pGina/Installer/installer.iss`
-2.  Run msbuild:
+2. Update CHANGELOG.md
+3.  Run msbuild:
     * `msbuild /t:Clean pGinaBuild.msbuild.xml`
     * `msbuild pGinaBuild.msbuild.xml`
-3.  Commit changes, and tag as "v3.0.x.y"
-4.  Push changes and tag to github
-5.  Run Inno and build installer
-6.  Upload exe to downloads in github
-7.  Update the web site download link.
+4.  Commit changes, and tag as "v3.x.y.z"
+5.  Push changes and tag to github
+6.  Run Inno and build installer
+7.  Upload exe to downloads in github
+8.  Update the web site download link.
