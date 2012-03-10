@@ -12,7 +12,9 @@
     * `msbuild /t:Clean pGinaBuild.msbuild.xml`
     * `msbuild pGinaBuild.msbuild.xml`
 4.  Commit changes, and tag as "v3.x.y.z"
+    * tag: git tag v3.x.y.z -m 'Tag v3.x.y.z'
 5.  Push changes and tag to github
+    * Push with tag: git push --tag
 6.  Run Inno and build installer
 7.  Upload exe to downloads in github
 8.  Update the web site download link.
