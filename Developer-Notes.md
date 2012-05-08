@@ -2,6 +2,7 @@
 
 ## Rolling a release
 
+0. Make sure you are in the correct branch for the release you are rolling (e.g. v3.0).
 1. Update version information in:
     * `pGina/src/Core/Properties/SharedAssemblyInfo.cs`
     * `pGina/src/CredentialProvider/CredentialProvider.rc`
