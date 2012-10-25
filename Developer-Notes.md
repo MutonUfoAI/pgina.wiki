@@ -26,7 +26,7 @@
 ```
 Hello! We are excited to announce a new revision of pGina has been made available today.  Highlights of this revision are:
  [ contents of changelog, abbreviated to highlights if necessary ]
-Download information and a full description of changes are available on our site: http://www.pgina.org
+Download information and a full description of changes are available on our site: http://pgina.org
  
 Thanks,
 The pGina Team
