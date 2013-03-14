@@ -6,7 +6,7 @@ it splits apart after Nov 02, 2012
 
 I hope to see some changes to be merged ...
 
-**An installer to play arround with it is available [here](http://www.meduniwien.ac.at/user/michael.zellhofer/pGinaSetup-3.1.6.2.exe)**
+**An installer to play arround with it is available [stable](http://www.meduniwien.ac.at/user/michael.zellhofer/pGinaSetup-3.1.6.2.exe)** [experimental](http://www.meduniwien.ac.at/user/michael.zellhofer/pGinaSetup-3.1.6.3.exe)
 
 ***
 
